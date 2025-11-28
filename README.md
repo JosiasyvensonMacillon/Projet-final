@@ -9,7 +9,7 @@
 # Must have
 - [x] L'utilisateur peut créer un compte et se connecter afin d'accéder à l'application
 - [x] L'utilisateur peut visualiser les evenements sur une carte du territoire.
-- [ ] L'utilisateur peut partager un evenement via Whatsapp, Facebook etc...
+- [x] L'utilisateur peut partager un evenement via Whatsapp, Facebook etc...
 - [x] L’utilisateur peut recevoir une notification lorsqu’un incident survient.
 - [x] L’utilisateur peut rejoindre une invitation 
 - [x] L’utilisateur peut creer une invitation.
@@ -35,5 +35,5 @@
 - [ ] L'utilisateur peut activer un bouton SOS qui envoie une alerte instantanée avec sa localisation a ses contacts d'urgence.
 - [ ] L’application peut générer des statistiques de sécurité (par ex. nombre d’incidents signalés par semaine).
 # Prototype Figma
-https://www.figma.com/design/QPrcrus2kpvCrumnoq4kh2/Projet-Final?node-id=0-1&t=64gCLyzVxTfbTBFe-1
+https://www.figma.com/design/uWlWL7GiBILeoTWufYybNY/projet-final?node-id=0-1&t=m0uDA9rYdJiigqZj-1
 <img src="Android Compact - 1.png" width=200>  <img src="Android Compact - 2.png" width=200>  <img src="Android Compact - 3.png" width=200>  <img src="Android Compact - 4.png" width=200>  <img src="Android Compact - 5.png" width=200>  <img src="Android Compact - 6.png" width=200> 
