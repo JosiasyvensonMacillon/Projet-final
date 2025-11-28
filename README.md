@@ -36,4 +36,5 @@
 - [ ] L’application peut générer des statistiques de sécurité (par ex. nombre d’incidents signalés par semaine).
 # Prototype Figma
 https://www.figma.com/design/uWlWL7GiBILeoTWufYybNY/projet-final?node-id=0-1&t=m0uDA9rYdJiigqZj-1
-<img src="Android Compact - 1.png" width=200>  <img src="Android Compact - 2.png" width=200>  <img src="Android Compact - 3.png" width=200>  <img src="Android Compact - 4.png" width=200>  <img src="Android Compact - 5.png" width=200>  <img src="Android Compact - 6.png" width=200> 
+<img src="Android Compact - 1.png" width=200>  <img src="Android Compact - 2.png" width=200>  <img src="Android Compact - 3.png" width=200>  <img src="Android Compact - 4.png" width=200> 
+ <img src="Android Compact - 5.png" width=200>  <img src="Android Compact - 6.png" width=200> 
